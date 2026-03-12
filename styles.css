@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+  background-color: #1c1c1c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 320px;
+  padding: 20px;
+}
+
+.display {
+  background-color: #1c1c1c;
+  color: #ffffff;
+  font-size: 64px;
+  font-weight: 300;
+  text-align: right;
+  padding: 20px;
+  margin-bottom: 10px;
+  min-height: 100px;
+  overflow: hidden;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 50%;
+  font-size: 28px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn:active {
+  transform: scale(0.95);
+  opacity: 0.8;
+}
+
+.btn-number {
+  background-color: #333333;
+  color: #ffffff;
+}
+
+.btn-number:hover {
+  background-color: #4a4a4a;
+}
+
+.btn-function {
+  background-color: #a5a5a5;
+  color: #000000;
+}
+
+.btn-function:hover {
+  background-color: #d4d4d4;
+}
+
+.btn-operator {
+  background-color: #ff9f0a;
+  color: #ffffff;
+}
+
+.btn-operator:hover {
+  background-color: #ffb340;
+}
+
+.btn-equals {
+  background-color: #ff9f0a;
+  color: #ffffff;
+}
+
+.btn-equals:hover {
+  background-color: #ffb340;
+}
+
+.btn-zero {
+  grid-column: span 2;
+  border-radius: 40px;
+  aspect-ratio: auto;
+  justify-content: flex-start;
+  padding-left: 30px;
+}
